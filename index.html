@@ -93,6 +93,10 @@
 
   .row{display:flex;gap:10px}
   .row .pill{flex:1}
+
+  /* ---------- версия внизу формы ---------- */
+  .ver{text-align:center;color:var(--dim);font-size:12px;margin-top:6px;
+    font-variant-numeric:tabular-nums;user-select:none}
 </style>
 </head>
 <body>
@@ -156,6 +160,8 @@
     <button class="pill on" id="auto">Авто: вкл</button>
     <button class="pill" id="tone">Эталонный звук</button>
   </div>
+
+  <div class="ver" id="ver">v.26.12.03</div>
 </div>
 
 <script>
